@@ -11,6 +11,11 @@ public class LaunchChrome {
 		System.out.println("Hallo Selenium");
 		Scanner scn = new Scanner(System.in);
 		WebDriver driver =new ChromeDriver();
+		
+		
+		WebDriver driver2 = driver;
+		
+		
 	}
 
 }
